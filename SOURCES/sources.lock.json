@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libcloudproviders-0.3.6.tar.xz",
+      "gost12": "79c6c627e9b013f0cd4161664f379a8bb00077fd8fbb93fc375412dacb6ef5bd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libcloudproviders-0.3.6.tar.xz",
+      "remote_url": "https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6.tar.xz",
+      "sha256": "3b75110b3a4fdef4c5c5a440e48701fe054d2ae061d156c89136bb5ba05e74b7",
+      "size": 23844,
+      "token": "https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6.tar.xz",
+      "wanted": "libcloudproviders-0.3.6.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libcloudproviders",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.3.6-1",
+    "name": "libcloudproviders",
+    "release": "1",
+    "version": "0.3.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libcloudproviders.spec",
+    "gost12": "831ef9daccc3b221e03d9a5f6c2bf5dfe965ee1a0dc088347d6b5839e54ad668",
+    "preprocessed_sha256": "384d2bf12ade62daf1e855548c5de019ece6434137104abe5ada8438e5481998",
+    "sha256": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/libcloudproviders"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "libcloudproviders",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcloudproviders"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2d95c09ee745c300495b5351cb90a5e7352cd56493de31690a8ac4d72722a86b"
+        }
+      ],
+      "purl": "pkg:rpm/libcloudproviders@0.3.6-1",
+      "type": "library",
+      "version": "0.3.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b75110b3a4fdef4c5c5a440e48701fe054d2ae061d156c89136bb5ba05e74b7"
+        }
+      ],
+      "name": "libcloudproviders-0.3.6.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libcloudproviders-0.3.6.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/libcloudproviders"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "libcloudproviders",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcloudproviders"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2d95c09ee745c300495b5351cb90a5e7352cd56493de31690a8ac4d72722a86b"
+        }
+      ],
+      "purl": "pkg:rpm/libcloudproviders@0.3.6-1",
+      "type": "library",
+      "version": "0.3.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

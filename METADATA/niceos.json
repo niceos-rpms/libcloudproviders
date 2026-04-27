@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libcloudproviders:libcloudproviders:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gtk-doc",
+      "meson",
+      "pkgconfig(gi-docgen)",
+      "pkgconfig(gio-2.0)",
+      "pkgconfig(glib-2.0)",
+      "pkgconfig(gobject-introspection-1.0)",
+      "vala"
+    ],
+    "Requires": [
+      "libcloudproviders(x86-64) = 0.3.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libcloudproviders@0.3.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2d95c09ee745c300495b5351cb90a5e7352cd56493de31690a8ac4d72722a86b",
+  "metadata_format": 2,
+  "package_dir": "libcloudproviders",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libcloudproviders.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libcloudproviders-0.3.6.tar.xz",
+        "gost12": "79c6c627e9b013f0cd4161664f379a8bb00077fd8fbb93fc375412dacb6ef5bd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libcloudproviders-0.3.6.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6.tar.xz",
+        "sha256": "3b75110b3a4fdef4c5c5a440e48701fe054d2ae061d156c89136bb5ba05e74b7",
+        "size": 23844,
+        "token": "https://download.gnome.org/sources/libcloudproviders/0.3/libcloudproviders-0.3.6.tar.xz",
+        "wanted": "libcloudproviders-0.3.6.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.3.6-1",
+    "gost12": "831ef9daccc3b221e03d9a5f6c2bf5dfe965ee1a0dc088347d6b5839e54ad668",
+    "license": "LGPL-3.0-or-later",
+    "name_tag": "libcloudproviders",
+    "preprocessed_sha256": "384d2bf12ade62daf1e855548c5de019ece6434137104abe5ada8438e5481998",
+    "release": "1",
+    "sha256": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca",
+    "summary": "Library for integration of cloud storage providers",
+    "url": "https://gitlab.gnome.org/GNOME/libcloudproviders",
+    "version": "0.3.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "gitlab.gnome.org"
+    ]
+  }
+}

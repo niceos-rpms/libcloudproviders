@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libcloudproviders",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.3.6-1",
+        "old": "0.3.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libcloudproviders",
+        "old": "libcloudproviders"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.3.6",
+        "old": "0.3.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libcloudproviders-0.3.6.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca",
+      "exists_in_core": true,
+      "new_sha256": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca",
+      "old_lock_sha256": "0caa2f8ac0148d241f9b2b647fd4378ab2d8701e35e7cd02fc510b2ca1f5a3ca"
+    },
+    "spec_file": "libcloudproviders.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libcloudproviders",
+  "run_id": "20260427T175349Z"
+}
